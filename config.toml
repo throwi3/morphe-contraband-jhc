@@ -12,3 +12,10 @@ rv-brand = "Hush"
 app-name = "Tumblr"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/tumblr-inc/tumblr"
 arch = "arm64-v8a"
+
+[Brave-Origin]
+patches-source = "heval99/Heval-Morphe-Patches"
+rv-brand = "Heval"
+app-name = "Brave"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/brave-software/brave-browser"
+arch = "arm64-v8a"
